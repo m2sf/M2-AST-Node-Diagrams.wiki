@@ -41,6 +41,9 @@ The structure of the AST used by M2Sharp is described below in S-expression form
 
 The `EMPTY` node encodes the absence of an optional sub-node.
 
+#### Graph ####
+![empty](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/empty.png)
+
 #### S-Expression ####
 
 ```
