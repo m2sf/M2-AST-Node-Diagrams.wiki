@@ -1,6 +1,6 @@
 ## Abstract Syntax Tree ##
 
-The M2C/M2J/M2Sharp compilers encodes valid Modula-2 input in memory as an abstract syntax tree (AST).
+The M2C/M2J/M2Sharp compilers encode valid Modula-2 input in memory as an abstract syntax tree (AST).
 
 The AST uses three kinds of nodes.
 * an `EMPTY` sentinel node
@@ -102,13 +102,17 @@ definitionList :=
 
 The `IMPLIST` node encodes the entirety of import directives in a module.
 
+#### Graph ####
+![implist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/implist.png)
+
+#### S-Expression ####
 ```
 importListNode :=
   '(' IMPLIST import+ ')'
   ;
 
 import :=
-  qImportNode | unqImportNode
+  importNode | unqImportNode
   ;
 ```
 
@@ -117,7 +121,7 @@ import :=
 The `IMPORT` node encodes a qualified import directive.
 
 ```
-qImportNode :=
+importNode :=
   '(' IMPORT identList ')'
   ;
   
