@@ -120,6 +120,10 @@ import :=
 
 The `IMPORT` node encodes a qualified import directive.
 
+#### Graph ####
+![import](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/import.png)
+
+#### S-Expression ####
 ```
 importNode :=
   '(' IMPORT identList ')'
@@ -132,6 +136,10 @@ identList := identListNode ; /* terminal node */
 
 The `UNQIMP` node encodes an unqualified import directive.
 
+#### Graph ####
+![unqimp](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/unqimp.png)
+
+#### S-Expression ####
 ```
 unqImportNode :=
   '(' UNQIMP moduleIdent identList ')'
