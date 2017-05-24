@@ -116,7 +116,7 @@ import :=
   ;
 ```
 
-#### Qualified Import Node ####
+### Qualified Import Node ###
 
 The `IMPORT` node encodes a qualified import directive.
 
@@ -132,7 +132,7 @@ importNode :=
 identList := identListNode ; /* terminal node */
 ```
 
-#### Unqualified Import Node ####
+### Unqualified Import Node ###
 
 The `UNQIMP` node encodes an unqualified import directive.
 
@@ -146,7 +146,7 @@ unqImportNode :=
   ;
 ```
 
-#### Definition List Node ####
+### Definition List Node ###
 
 The `DEFLIST` node encodes one or more definitions.
 
@@ -164,7 +164,7 @@ definition :=
   ;
 ```
 
-#### Constant Definition Node ####
+### Constant Definition Node ###
 
 The `CONSTDEF` node encodes a constant definition.
 
@@ -178,7 +178,7 @@ constDefNode :=
   ;
 ```  
 
-#### Type Definition Node ####
+### Type Definition Node ###
 
 The `TYPEDEF` node encodes a type definition.
 
@@ -201,7 +201,7 @@ typeNode :=
   ;
 ```
   
-#### Procedure Definition Node ####
+### Procedure Definition Node ###
 
 The `PROCDEF` node encodes a procedure definition.
 
@@ -219,7 +219,7 @@ formalParamList :=
   ;
 ```  
 
-#### Subrange Type Definition Node ####
+### Subrange Type Definition Node ###
 
 The `SUBR` node encodes a subrange type definition.
 
@@ -241,7 +241,7 @@ subrBaseType :=
   ;
 ```
 
-#### Enumeration Type Definition Node ####
+### Enumeration Type Definition Node ###
 
 The `ENUM` node encodes an enumeration type definition.
 
@@ -255,7 +255,7 @@ enumTypeNode :=
   ;
 ```
   
-#### Set Type Definition Node ####
+### Set Type Definition Node ###
 
 The `SET` node encodes a set type definition.
 
@@ -273,7 +273,7 @@ countableType :=
   ; 
 ```  
 
-#### Array Type Definition Node ####
+### Array Type Definition Node ###
 
 The `ARRAY` node encodes an array type definition.
 
@@ -289,7 +289,7 @@ arrayTypeNode :=
 arrayBaseType := fieldType ;
 ```
 
-#### Simple Record Type Definition Node ####
+### Simple Record Type Definition Node ###
 
 The `RECORD` node encodes a non-variant non-extensible record type definition.
 
@@ -303,7 +303,7 @@ recTypeNode :=
   ;
 ```
 
-#### Pointer Type Definition Node ####
+### Pointer Type Definition Node ###
 
 The `POINTER` node encodes a pointer type definition.
 
@@ -317,7 +317,7 @@ pointerTypeNode :=
   ;
 ```
   
-#### Procedure Type Definition Node ####
+### Procedure Type Definition Node ###
 
 The `PROCTYPE` node encodes a procedure type definition.
 
@@ -339,7 +339,7 @@ returnedType :=
    ;
 ```
 
-#### Extensible Record Type Definition Node ####
+### Extensible Record Type Definition Node ###
 
 The `EXTREC` node encodes an extensible record type definition.
 
@@ -357,7 +357,7 @@ recBaseType :=
   ;
 ```
 
-#### Variant Record Type Definition Node ####
+### Variant Record Type Definition Node ###
 
 The `VRNTREC` node encodes a variant record type definition.
 
@@ -371,7 +371,7 @@ variantRecTypeNode :=
   ;
 ```
 
-#### Array Index Type List Node ####
+### Array Index Type List Node ###
 
 The `INDEXLIST` node encodes one or more index types within an array type definition.
 
@@ -387,7 +387,7 @@ indexTypeListNode :=
 indexType := countableType ;
 ```
 
-#### Simple FieldList Sequence Node ####
+### Simple FieldList Sequence Node ###
 
 The `FIELDLISTSEQ` node encodes a non-variant field list sequence within a record type definition.
 
@@ -397,7 +397,7 @@ fieldListSeqNode :=
   ;
 ```
 
-#### Simple FieldList Node ####
+### Simple FieldList Node ###
 
 The `FIELDLIST` node encodes a non-variant field list within a field list sequence
 
@@ -416,7 +416,7 @@ fieldType :=
   ;
 ```
 
-#### Variant Record FieldList Sequence Node ####
+### Variant FieldList Sequence Node ###
 
 The `VFLISTSEQ` node encodes a variant field list sequence within a variant record type definition.
 
@@ -426,7 +426,7 @@ variantFieldListSeqNode :=
   ;
 ```
   
-#### Variant FieldList Node ####
+### Variant FieldList Node ###
 
 The `VFLIST` node encodes a variant field list within a variant field list sequence.
 
@@ -448,7 +448,7 @@ defaultFieldListSeq :=
   ;
 ```
 
-#### Variant List Node ####
+### Variant List Node ###
 
 The `VARIANTLIST` node encodes a variant list within a variant field list.
 
@@ -458,7 +458,7 @@ variantList :=
   ;
 ```
   
-#### Variant Node ####
+### Variant Node ###
 
 The `VARIANT` node encodes a variant within a variant list.
 
@@ -478,7 +478,7 @@ caseLabelListNode :=
   ;
 ```
 
-#### Case Labels Node ####
+### Case Labels Node ###
 
 The `CLABELS` node encodes start and end labels within a case label list.
 
@@ -492,7 +492,7 @@ startLabel := exprNode ;
 endLabel :=  exprNode | emptyNode ;
 ```
 
-#### Formal Type List Node ####
+### Formal Type List Node ###
 
 The `FTYPELIST` node encodes a formal type list within a procedure type definition.
 
@@ -514,7 +514,7 @@ attrFormalType :=
   ;
 ```
   
-#### Open Array Parameter Node ####
+### Open Array Parameter Node ###
 
 The `OPENARRAY` node encodes an open array parameter within a formal type list.
 
@@ -528,7 +528,7 @@ typeIdent :=
   ;
 ```
 
-#### CONST Parameter Node ####
+### CONST Parameter Node ###
 
 The `CONSTP` node encodes a `CONST` parameter within a formal type list.
 
@@ -538,7 +538,7 @@ constAttrFormalTypeNode :=
   ;
 ```
 
-#### VAR Parameter Node ####
+### VAR Parameter Node ###
 
 The `VARP` node encodes a `VAR` parameter within a formal type list.
 
@@ -548,7 +548,7 @@ varAttrFormalTypeNode :=
   ;
 ```
 
-#### Formal Parameter List Node ####
+### Formal Parameter List Node ###
 
 The `FPARAMLIST` node encodes a formal parameter list within a procedure type definition or procedure signature.
 
@@ -562,7 +562,7 @@ formalParamListNode :=
   ;
 ```
 
-#### Formal Parameters Node ####
+### Formal Parameters Node ###
 
 The `FPARAMS` node encodes formal parameters within a formal parameter list.
 
@@ -576,7 +576,7 @@ formalParamsNode :=
   ;
 ```
   
-#### Program Or Implementation Module Node ####
+### Program Or Implementation Module Node ###
 
 The `IMPMOD` node encodes an implementation module.
 
@@ -594,7 +594,7 @@ priority :=
   ;
 ```
   
-#### Block Node ####
+### Block Node ###
 
 The `BLOCK` node encodes a block within a module or procedure.
 
@@ -616,7 +616,7 @@ body :=
   ;
 ```
   
-#### Declaration List Node ####
+### Declaration List Node ###
 
 The `DECLLIST` node encodes one or more declarations within a block.
 
@@ -630,7 +630,7 @@ declarationNode :=
   ;
 ```
 
-#### Type Declaration Node ####
+### Type Declaration Node ###
 
 The `TYPEDECL` node encodes a type declaration.
 
@@ -640,7 +640,7 @@ typeDeclNode :=
   ;
 ```
 
-#### Variable Declaration Node ####
+### Variable Declaration Node ###
 
 The `VARDECL` node encodes a variable declaration.
 
@@ -650,7 +650,7 @@ varDeclNode :=
   ;
 ```
 
-#### Procedure Declaration Node ####
+### Procedure Declaration Node ###
 
 The `PROC` node encodes a procedure declaration.
 
@@ -660,7 +660,7 @@ procDeclNode :=
   ;
 ```
 
-#### Module Declaration Node ####
+### Module Declaration Node ###
 
 The `MODDECL` node encodes a local module declaration.
 
@@ -678,9 +678,9 @@ exportList :=
   ;
 ```
 
-#### Variable Size Record Type Declaration Node ####
+### Variable Size Record Type Declaration Node ###
 
-The `VSREC` node encodes a variable size record type declaration.
+The `VSR` node encodes a variable size record type declaration.
 
 #### Graph ####
 ![vsrec](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vsrec.png)
@@ -692,7 +692,7 @@ vsrTypeNode :=
   ;
 ```
 
-#### Variable Size Field Node ####
+### Variable Size Field Node ###
 
 The `VSFIELD` node encodes the indeterminate field of a variable size record type.
 
@@ -708,7 +708,7 @@ determinantField := IdentNode ;
 varSizeFieldType := qualidentNode ;
 ```
 
-#### Unqualified Export Node ####
+### Unqualified Export Node ###
 
 The `EXPORT` node encodes an unqualified export directive within a local module declaration.
 
@@ -718,7 +718,7 @@ unqualExportNode :=
   ;
 ```
 
-#### Qualified Export Node ####
+### Qualified Export Node ###
 
 The `QUALEXP` node encodes a qualified export directive within a local module declaration.
 
@@ -728,7 +728,7 @@ qualExportNode :=
   ;
 ```
 
-#### Statement Sequence Node ####
+### Statement Sequence Node ###
 
 The `STMTSEQ` node encodes a statement sequence.
 
@@ -744,7 +744,7 @@ statementNode :=
   ;
 ```
 
-#### Assignment Node ####
+### Assignment Node ###
 
 The `ASSIGN` node encodes an assignment statement.
 
@@ -762,7 +762,7 @@ designator :=
   ;
 ```
   
-#### Procedure Call Node ####
+### Procedure Call Node ###
 
 The `PCALL` node encodes a procedure call statement.
 
@@ -776,7 +776,7 @@ actualParams :=
   ;
 ```
 
-#### RETURN Statement Node ####
+### RETURN Statement Node ###
 
 The `RETURN` node encodes a `RETURN` statement.
 
@@ -790,7 +790,7 @@ returnValue :=
   ;
 ```
 
-#### WITH Statement Node ####
+### WITH Statement Node ###
 
 The `WITH` node encodes a `WITH` statement.
 
@@ -804,7 +804,7 @@ withStmtNode :=
   ;
 ```
 
-#### IF Statement Node ####
+### IF Statement Node ###
 
 The `IF` node encodes an `IF` statement.
 
@@ -828,7 +828,7 @@ elseBranch :=
   ;
 ```
 
-#### CASE Statement Node ####
+### CASE Statement Node ###
 
 The `SWITCH` statement encodes a `CASE` statement.
 
@@ -838,7 +838,7 @@ caseStmtNode :=
   ;
 ```
 
-#### LOOP Statement Node ####
+### LOOP Statement Node ###
 
 The `LOOP` node encodes a `LOOP` statement.
 
@@ -852,7 +852,7 @@ loopStmtNode :=
   ;
 ```
 
-#### WHILE Statement Node ####
+### WHILE Statement Node ###
 
 The `WHILE` node encodes a `WHILE` statement.
 
@@ -866,7 +866,7 @@ whileStmtNode :=
   ;
 ```
 
-#### REPEAT Statement Node #####
+### REPEAT Statement Node ####
 
 The `REPEAT` node encodes a `REPEAT` statement.
 
@@ -880,7 +880,7 @@ repeatStmtNode :=
   ;
 ```
 
-#### FOR Statement Node ####
+### FOR Statement Node ###
 
 The `FORTO` node encodes a `FOR` statement.
 
@@ -902,7 +902,7 @@ stepValue :=
   ;
 ```
 
-#### EXIT Statement Node ####
+### EXIT Statement Node ###
 
 The `EXIT` encodes an `EXIT` statement.
 
@@ -912,7 +912,7 @@ exitStmtNode :=
   ;
 ```
   
-#### Actual Parameters Node ####
+### Actual Parameters Node ###
 
 The `ARGS` node encodes actual parameters in a procedure or function call.
 
@@ -922,7 +922,7 @@ actualParamsNode :=
   ;
 ```
 
-#### ELSIFSEQ Node ####
+### ELSIFSEQ Node ###
 
 The `ELSIFSEQ` node encodes an `ELSIF` sequence within an `IF` statement.
 
@@ -932,7 +932,7 @@ elsifSeqNode :=
   ;
 ```
 
-#### ELSIF Node ####
+### ELSIF Node ###
 
 The `ELSIF` node encodes a single `ELSIF` branch within an `IF` statement.
 
@@ -946,7 +946,7 @@ elsifNode :=
   ;
 ```
 
-#### CASE List Node ####
+### CASE List Node ###
 
 The `CASELIST` node encodes a case list within a `CASE` statement.
 
@@ -956,7 +956,7 @@ caseListNode :=
   ;
 ```
 
-#### CASE Branch Node ####
+### CASE Branch Node ###
 
 The `CASE` node encodes a case branch within a `CASE` statement.
 
@@ -966,7 +966,7 @@ caseBranchNode :=
   ;
 ```
 
-#### Set Element List Node ####
+### Set Element List Node ###
 
 The `ELEMLIST` node encodes the element list within a set value.
 
@@ -980,7 +980,7 @@ element :=
   ;
 ```
 
-#### Expression Range Node ####
+### Expression Range Node ###
 
 The `RANGE` node encodes a value range.
 
@@ -994,7 +994,7 @@ lowerValue := expr ;
 upperValue := expr ;
 ```
 
-#### Record Field Selector Node ####
+### Record Field Selector Node ###
 
 The `FIELD` node encodes a record field selector.
 
@@ -1008,7 +1008,7 @@ selector :=
   ;
 ```
 
-#### Array Index Node ####
+### Array Index Node ###
 
 The `INDEX` node encodes an array subscript selector.
 
@@ -1028,7 +1028,7 @@ exprNode :=
   ;
 ```
 
-#### Designator Node ####
+### Designator Node ###
 
 The `DESIG` node encodes a designator.
 
@@ -1050,7 +1050,7 @@ tail :=
   ;
 ```
 
-#### Pointer Dereference Node ####
+### Pointer Dereference Node ###
 
 The `DEREF` node encodes a pointer dereference.
 
@@ -1060,7 +1060,7 @@ derefNode :=
   ;
 ```
 
-#### Arithmetic Negation Sub-Expression Node ####
+### Arithmetic Negation Sub-Expression Node ###
 
 The `NEQ` node encodes a sub-expression of the form `- expr`.
 
@@ -1072,7 +1072,7 @@ negNode :=
 right : exprNode ;
 ```
 
-#### Logical Negation Sub-Expression Node ####
+### Logical Negation Sub-Expression Node ###
 
 The `NOT` node encodes a sub-expression of the form `NOT expr`.
 
@@ -1082,7 +1082,7 @@ notNode :=
   ;
 ```
   
-#### Equality Sub-Expression Node ####
+### Equality Sub-Expression Node ###
 
 The `EQ` node encodes a sub-expression of the form `expr1 = expr2`.
 
@@ -1094,7 +1094,7 @@ eqNode :=
 left : exprNode ;
 ```
 
-#### Inequality Sub-Expression Node ####
+### Inequality Sub-Expression Node ###
 
 The `NEQ` node encodes a sub-expression of the form `expr1 # expr2`.
 
@@ -1104,7 +1104,7 @@ neqNode :=
   ;
 ```
 
-#### Less-Than Sub-Expression Node ####
+### Less-Than Sub-Expression Node ###
 
 The `LT` node encodes a sub-expression of the form `expr1 < expr2`.
 
@@ -1114,7 +1114,7 @@ ltNode :=
   ;
 ```
   
-#### Less-Than-Or-Equal Sub-Expression Node ####
+### Less-Than-Or-Equal Sub-Expression Node ###
 
 The `LTEQ` node encodes a sub-expression of the form `expr1 <= expr2`.
 
@@ -1124,7 +1124,7 @@ ltEqNode :=
   ;
 ```
 
-#### Greater-Than Sub-Expression Node ####
+### Greater-Than Sub-Expression Node ###
 
 The `LT` node encodes a sub-expression of the form `expr1 > expr2`.
 
@@ -1134,7 +1134,7 @@ gtNode :=
   ;
 ```
   
-#### Greater-Than-Or-Equal Sub-Expression Node ####
+### Greater-Than-Or-Equal Sub-Expression Node ###
 
 The `GTEQ` node encodes a sub-expression of the form `expr1 >= expr2`.
 
@@ -1144,7 +1144,7 @@ gtEqNode :=
   ;
 ```
 
-#### Set Membership Sub-Expression Node ####
+### Set Membership Sub-Expression Node ###
 
 The `IN` node encodes a sub-expression of the form `expr1 IN expr2`.
 
@@ -1154,7 +1154,7 @@ inNode :=
   ;
 ```
 
-#### Plus Sub-Expression Node ####
+### Plus Sub-Expression Node ###
 
 The `PLUS` node encodes a sub-expression of the form `expr1 + expr2`.
 
@@ -1164,7 +1164,7 @@ plusNode :=
   ;
 ```
   
-#### Minus Sub-Expression Node ####
+### Minus Sub-Expression Node ###
 
 The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
 
@@ -1174,7 +1174,7 @@ minusNode :=
   ;
 ```
 
-#### Logical Disjunction Sub-Expression Node ####
+### Logical Disjunction Sub-Expression Node ###
 
 The `OR` node encodes a sub-expression of the form `expr1 OR expr2`.
 
@@ -1184,7 +1184,7 @@ orNode :=
   ;
 ```
 
-#### Asterisk Sub-Expression Node ####
+### Asterisk Sub-Expression Node ###
 
 The `ASTERISK` node encodes a sub-expression of the form `expr1 * expr2`.
 
@@ -1194,7 +1194,7 @@ asteriskNode :=
   ;
 ```
   
-#### Solidus Sub-Expression Node ####
+### Solidus Sub-Expression Node ###
 
 The `SOLIDUS` node encodes a sub-expression of the form `expr1 / expr2`.
 
@@ -1204,7 +1204,7 @@ solidusNode :=
   ;
 ```
 
-#### Euclidean Division Sub-Expression Node ####
+### Euclidean Division Sub-Expression Node ###
 
 The `DIV` node encodes a sub-expression of the form `expr1 DIV expr2`.
 
@@ -1214,7 +1214,7 @@ divNode :=
   ;
 ```
 
-#### Remainder of Euclidean Division Sub-Expression Node ####
+### Remainder of Euclidean Division Sub-Expression Node ###
 
 The `MOD` node encodes a sub-expression of the form `expr1 MOD expr2`.
 
@@ -1224,7 +1224,7 @@ modulusNode :=
   ;
 ```
 
-#### Logical Conjunction Sub-Expression Node ####
+### Logical Conjunction Sub-Expression Node ###
 
 The `AND` node encodes a sub-expression of the form `expr1 AND expr2`.
 
@@ -1234,7 +1234,7 @@ andNode :=
   ;
 ```
 
-#### Function Call Sub-Expression Node ####
+### Function Call Sub-Expression Node ###
 
 The `FCALL` node encodes a function call sub-expression.
 
@@ -1248,7 +1248,7 @@ funcCallNode :=
   ;
 ```
   
-#### Set Value Sub-Expression Node ####
+### Set Value Sub-Expression Node ###
 
 The `SETVAL` node encodes a set value sub-expression.
 
@@ -1297,7 +1297,7 @@ identNode :=
   ;
   
   
-### Identifier List Node
+### Identifier List Node ###
 
 The `IDENTLIST` node encodes an identifier list.
 
