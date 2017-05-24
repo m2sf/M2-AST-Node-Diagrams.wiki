@@ -151,7 +151,7 @@ unqImportNode :=
 The `DEFLIST` node encodes one or more definitions.
 
 #### Graph ####
-![definition](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition.png)
+![deflist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/deflist.png)
 
 #### S-Expression ####
 ```
