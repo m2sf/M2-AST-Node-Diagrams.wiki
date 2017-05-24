@@ -168,6 +168,10 @@ definition :=
 
 The `CONSTDEF` node encodes a constant definition.
 
+#### Graph ####
+![constdef](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/constdef.png)
+
+#### S-Expression ####
 ```
 constDefNode :=
   '(' CONSTDEF identNode exprNode ')'
@@ -178,6 +182,13 @@ constDefNode :=
 
 The `TYPEDEF` node encodes a type definition.
 
+#### Graph ####
+![typedef](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/typedef.png)
+
+![type](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type.png)
+
+
+#### S-Expression ####
 ```
 typeDefNode :=
   '(' TYPEDEF identNode ( typeNode | emptyNode ) ')'
@@ -194,6 +205,10 @@ typeNode :=
 
 The `PROCDEF` node encodes a procedure definition.
 
+#### Graph ####
+![procdef](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/procdef.png)
+
+#### S-Expression ####
 ```
 procDefNode :=
   '(' PROCDEF identNode formalParamList returnType ')'
