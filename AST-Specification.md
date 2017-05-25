@@ -636,6 +636,10 @@ body :=
 
 The `DECLLIST` node encodes one or more declarations within a block.
 
+#### Graph ####
+![decllist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/decllist.png)
+
+#### S-Expression ####
 ```
 declarationListNode :=
   '(' DECLLIST declarationNode+ ')'
