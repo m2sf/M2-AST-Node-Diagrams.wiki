@@ -480,6 +480,10 @@ variantNode :=
 
 The `CLABELLIST` node encodes a case label list within a variant record definition or case statement.
 
+#### Graph ####
+![clabellist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/clabellist.png)
+
+#### S-Expression ####
 ```
 caseLabelListNode :=
   '(' CLABELLIST caseLabelsNode+ ')
