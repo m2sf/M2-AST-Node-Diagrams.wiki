@@ -456,6 +456,10 @@ defaultFieldListSeq :=
 
 The `VARIANTLIST` node encodes a variant list within a variant field list.
 
+#### Graph ####
+![variantlist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/variantlist.png)
+
+#### S-Expression ####
 ```
 variantList :=
   '(' VARIANTLIST variantNode+ ')'
