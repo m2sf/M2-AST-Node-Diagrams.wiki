@@ -508,6 +508,10 @@ endLabel :=  exprNode | emptyNode ;
 
 The `FTYPELIST` node encodes a formal type list within a procedure type definition.
 
+#### Graph ####
+![ftypelist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ftypelist.png)
+
+#### S-Expression ####
 ```
 formalTypeListNode :
   '(' FTYPELIST formalType+ ')'
