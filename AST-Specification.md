@@ -391,6 +391,10 @@ indexType := countableType ;
 
 The `FIELDLISTSEQ` node encodes a non-variant field list sequence within a record type definition.
 
+#### Graph ####
+![fieldlistseq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fieldlistseq.png)
+
+#### S-Expression ####
 ```
 fieldListSeqNode :=
   '(' FIELDLISTSEQ fieldListNode+ ')'
