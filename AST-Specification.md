@@ -752,6 +752,10 @@ qualExportNode :=
 
 The `STMTSEQ` node encodes a statement sequence.
 
+#### Graph ####
+![stmtseq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/stmtseq.png)
+
+#### S-Expression ####
 ```
 statementSeqNode :=
   '(' STMTSEQ statementNode+ ')'
