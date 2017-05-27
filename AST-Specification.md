@@ -1208,6 +1208,10 @@ ltEqNode :=
 
 The `GT` node encodes a sub-expression of the form `expr1 > expr2`.
 
+#### Graph ####
+![gt](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/gt.png)
+
+#### S-Expression ####
 ```
 gtNode :=
   '(' GT left right ')'
@@ -1218,6 +1222,10 @@ gtNode :=
 
 The `GTEQ` node encodes a sub-expression of the form `expr1 >= expr2`.
 
+#### Graph ####
+![gteq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/gteq.png)
+
+#### S-Expression ####
 ```
 gtEqNode :=
   '(' GTEQ left right ')'
