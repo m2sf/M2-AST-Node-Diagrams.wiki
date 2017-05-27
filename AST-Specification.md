@@ -1313,20 +1313,28 @@ slashNode :=
   ;
 ```
 
-### Euclidean Division Sub-Expression Node ###
+### Euclidean Division Expression Node ###
 
-The `DIV` node encodes a sub-expression of the form `expr1 DIV expr2`.
+The `DIV` node encodes an expression of the form `expr1 DIV expr2`.
 
+#### Graph ####
+![div](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/div.png)
+
+#### S-Expression ####
 ```
 divNode :=
   '(' DIV left right ')'
   ;
 ```
 
-### Remainder of Euclidean Division Sub-Expression Node ###
+### Remainder of Euclidean Division Expression Node ###
 
-The `MOD` node encodes a sub-expression of the form `expr1 MOD expr2`.
+The `MOD` node encodes an expression of the form `expr1 MOD expr2`.
 
+#### Graph ####
+![mod](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/mod.png)
+
+#### S-Expression ####
 ```
 modulusNode :=
   '(' MOD left right ')'
