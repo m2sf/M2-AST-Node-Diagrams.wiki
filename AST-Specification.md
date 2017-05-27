@@ -819,6 +819,10 @@ designator :=
 
 The `PCALL` node encodes a procedure call statement.
 
+#### Graph ####
+![pcall](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/pcall.png)
+
+#### S-Expression ####
 ```
 procCallNode :=
   '( PCALL designator actualParams ')'
@@ -833,6 +837,10 @@ actualParams :=
 
 The `RETURN` node encodes a `RETURN` statement.
 
+#### Graph ####
+![return](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/return.png)
+
+#### S-Expression ####
 ```
 returnStmtNode :=
   '(' RETURN returnValue ')'
