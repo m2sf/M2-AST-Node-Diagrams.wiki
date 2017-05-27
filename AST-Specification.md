@@ -2,10 +2,7 @@
 
 The M2C/M2J/M2Sharp compilers encode valid Modula-2 input in memory as an abstract syntax tree (AST).
 
-The AST uses three kinds of nodes.#### Graph ####
-![in](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/in.png)
-
-#### S-Expression ####
+The AST uses three kinds of nodes.
 
 * an `EMPTY` sentinel node
 * non-terminal nodes
