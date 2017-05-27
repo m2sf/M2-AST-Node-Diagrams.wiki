@@ -1322,15 +1322,25 @@ filenameNode :=
   '(' FILENAME '"' filename '"' ')'
   ;
   
-  
-(88) OPTIONS -- Compiler Options Node
 
-Signature: (OPTIONS "foo" "bar" "baz" ...)
+### Compiler Options Node ###
 
+The `OPTIONS` encodes the compiler options used when compiling the source file.
+
+#### Graph ####
+![options](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/options.png)
+
+#### S-Expression ####
+```
 optionsNode :=
   '(' OPTIONS ( '"' option-name '"' )+ ')'
   ;
-  
+```
+
+#### Example ####
+```
+(OPTIONS "--pim4" "--no-synonyms" "--no-coroutines" ...)
+```
   
 (89) IDENT -- Identifier Node
 
