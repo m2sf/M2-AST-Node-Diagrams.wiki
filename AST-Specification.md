@@ -1006,6 +1006,10 @@ caseBranchNode :=
 
 The `ELEMLIST` node encodes the element list within a set value.
 
+#### Graph ####
+![elemlist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/elemlist.png)
+
+#### S-Expression ####
 ```
 elementListNode :=
   '(' ELEMLIST element+ ')'
