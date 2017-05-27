@@ -1108,7 +1108,11 @@ The `DEREF` node encodes a pointer dereference.
 #### S-Expression ####
 ```
 derefNode :=
-  '(' DEREF designator ')'
+  '(' DEREF pointer ')'
+  ;
+
+pointer :=
+  qualident | derefNode | designatorNode
   ;
 ```
 
