@@ -1250,6 +1250,10 @@ inNode :=
 
 The `PLUS` node encodes a sub-expression of the form `expr1 + expr2`.
 
+#### Graph ####
+![plus](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/plus.png)
+
+#### S-Expression ####
 ```
 plusNode :=
   '(' PLUS left right ')'
@@ -1260,6 +1264,10 @@ plusNode :=
 
 The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
 
+#### Graph ####
+![minus](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/minus.png)
+
+#### S-Expression ####
 ```
 minusNode :=
   '(' '-' left right ')'
