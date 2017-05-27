@@ -753,6 +753,10 @@ varSizeFieldType := qualidentNode ;
 
 The `EXPORT` node encodes an unqualified export directive within a local module declaration.
 
+#### Graph ####
+![export](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/export.png)
+
+#### S-Expression ####
 ```
 unqualExportNode :=
   '(' EXPORT identListNode ')'
@@ -763,6 +767,10 @@ unqualExportNode :=
 
 The `QUALEXP` node encodes a qualified export directive within a local module declaration.
 
+#### Graph ####
+![qualexp](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/qualexp.png)
+
+#### S-Expression ####
 ```
 qualExportNode :=
   '(' QUALEXP identListNode ')'
