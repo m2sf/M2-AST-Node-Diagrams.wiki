@@ -930,6 +930,10 @@ stepValue :=
 
 The `EXIT` encodes an `EXIT` statement.
 
+#### Graph ####
+![exit](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/exit.png)
+
+#### S-Expression ####
 ```
 exitStmtNode :=
   '(' EXIT ')'
