@@ -663,6 +663,10 @@ declarationNode :=
 
 The `TYPEDECL` node encodes a type declaration.
 
+#### Graph ####
+![typedecl](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/typedecl.png)
+
+#### S-Expression ####
 ```
 typeDeclNode :=
   '(' TYPEDECL identNode ( typeNode | vsrTypeNode ) ')'
@@ -671,8 +675,12 @@ typeDeclNode :=
 
 ### Variable Declaration Node ###
 
-The `VARDECL` node encodes a variable declaration.
+The `VARDECL` node encodes a variable or field declaration.
 
+#### Graph ####
+![vardecl](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vardecl.png)
+
+#### S-Expression ####
 ```
 varDeclNode :=
   '(' VARDECL identListNode fieldType ')'
@@ -683,9 +691,13 @@ varDeclNode :=
 
 The `PROC` node encodes a procedure declaration.
 
+#### Graph ####
+![proc](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/proc.png)
+
+#### S-Expression ####
 ```
 procDeclNode :=
-  '(' PROC procDefNode blockNode ')'
+  '(' PROC identNode formalParamListNode blockNode ')'
   ;
 ```
 
