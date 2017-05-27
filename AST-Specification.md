@@ -1118,7 +1118,7 @@ pointer :=
 
 ### Arithmetic Negation Sub-Expression Node ###
 
-The `NEQ` node encodes a sub-expression of the form `- expr`.
+The `NEG` node encodes a sub-expression of the form `- expr`.
 
 #### Graph ####
 ![neg](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neg.png)
@@ -1150,6 +1150,10 @@ notNode :=
 
 The `EQ` node encodes a sub-expression of the form `expr1 = expr2`.
 
+#### Graph ####
+![eq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/eq.png)
+
+#### S-Expression ####
 ```
 eqNode :=
   '(' EQ left right ')'
@@ -1162,6 +1166,10 @@ left : exprNode ;
 
 The `NEQ` node encodes a sub-expression of the form `expr1 # expr2`.
 
+#### Graph ####
+![neq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neq.png)
+
+#### S-Expression ####
 ```
 neqNode :=
   '(' NEQ left right ')'
