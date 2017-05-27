@@ -928,7 +928,7 @@ stepValue :=
 
 ### EXIT Statement Node ###
 
-The `EXIT` encodes an `EXIT` statement.
+The `EXIT` node encodes an `EXIT` statement.
 
 #### Graph ####
 ![exit](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/exit.png)
