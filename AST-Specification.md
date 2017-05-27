@@ -855,7 +855,7 @@ elseBranch :=
 
 ### CASE Statement Node ###
 
-The `SWITCH` statement encodes a `CASE` statement.
+The `SWITCH` node encodes a `CASE` statement.
 
 #### Graph ####
 ![switch](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/switch.png)
