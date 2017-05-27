@@ -1359,6 +1359,20 @@ modulusNode :=
   ;
 ```
 
+### Set Difference Expression Node ###
+
+The `BACKSLASH` node encodes an expression of the form `expr1 \ expr2`.
+
+#### Graph ####
+![backslash](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/backslash.png)
+
+#### S-Expression ####
+```
+modulusNode :=
+  '(' MOD left right ')'
+  ;
+```
+
 ### Function Call Sub-Expression Node ###
 
 The `FCALL` node encodes a function call sub-expression.
