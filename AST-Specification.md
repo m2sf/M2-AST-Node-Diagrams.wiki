@@ -857,6 +857,10 @@ elseBranch :=
 
 The `SWITCH` statement encodes a `CASE` statement.
 
+#### Graph ####
+![switch](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/switch.png)
+
+#### S-Expression ####
 ```
 caseStmtNode :=
   '(' SWITCH exprNode caseListNode elseBranch ')'
