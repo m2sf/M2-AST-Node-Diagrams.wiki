@@ -1102,6 +1102,10 @@ tail :=
 
 The `DEREF` node encodes a pointer dereference.
 
+#### Graph ####
+![deref](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/deref.png)
+
+#### S-Expression ####
 ```
 derefNode :=
   '(' DEREF designator ')'
