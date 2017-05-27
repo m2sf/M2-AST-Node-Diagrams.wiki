@@ -982,6 +982,10 @@ elsifNode :=
 
 The `CASELIST` node encodes a case list within a `CASE` statement.
 
+#### Graph ####
+![caselist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/caselist.png)
+
+#### S-Expression ####
 ```
 caseListNode :=
   '(' CASELIST caseBranchNode+ ')'
