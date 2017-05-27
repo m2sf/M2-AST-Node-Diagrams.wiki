@@ -1325,7 +1325,7 @@ filenameNode :=
 
 ### Compiler Options Node ###
 
-The `OPTIONS` encodes the compiler options used when compiling the source file.
+The `OPTIONS` node encodes the compiler options used when compiling the source file.
 
 #### Graph ####
 ![options](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/options.png)
