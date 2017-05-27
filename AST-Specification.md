@@ -1180,6 +1180,10 @@ neqNode :=
 
 The `LT` node encodes a sub-expression of the form `expr1 < expr2`.
 
+#### Graph ####
+![lt](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/lt.png)
+
+#### S-Expression ####
 ```
 ltNode :=
   '(' LT left right ')'
@@ -1190,6 +1194,10 @@ ltNode :=
 
 The `LTEQ` node encodes a sub-expression of the form `expr1 <= expr2`.
 
+#### Graph ####
+![lteq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/lteq.png)
+
+#### S-Expression ####
 ```
 ltEqNode :=
   '(' LTEQ left right ')'
@@ -1198,7 +1206,7 @@ ltEqNode :=
 
 ### Greater-Than Sub-Expression Node ###
 
-The `LT` node encodes a sub-expression of the form `expr1 > expr2`.
+The `GT` node encodes a sub-expression of the form `expr1 > expr2`.
 
 ```
 gtNode :=
