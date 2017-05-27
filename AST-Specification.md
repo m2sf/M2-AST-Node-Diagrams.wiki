@@ -697,7 +697,7 @@ The `PROC` node encodes a procedure declaration.
 #### S-Expression ####
 ```
 procDeclNode :=
-  '(' PROC identNode formalParamListNode blockNode ')'
+  '(' PROC identNode formalParamListNode returnedType blockNode ')'
   ;
 ```
 
