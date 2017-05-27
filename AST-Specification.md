@@ -1341,16 +1341,26 @@ optionsNode :=
 ```
 (OPTIONS "--pim4" "--no-synonyms" "--no-coroutines" ...)
 ```
-  
-(89) IDENT -- Identifier Node
 
-Signature: (IDENT "identifier")
+### Identifier Node ###
 
+The `IDENT` node encodes an identifier.
+
+#### Graph ####
+![ident](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ident.png)
+
+#### S-Expression ####
+```
 identNode :=
   '(' IDENT '"' Ident '"' ')'
   ;
-  
-  
+
+#### Example ####
+```
+(IDENT "foobar")
+```
+
+
 ### Identifier List Node ###
 
 The `IDENTLIST` node encodes an identifier list.
