@@ -1421,9 +1421,9 @@ setDiffNode :=
   ;
 ```
 
-### Function Call Sub-Expression Node ###
+### Function Call Expression Node ###
 
-The `FCALL` node encodes a function call sub-expression.
+The `FCALL` node encodes a function call expression.
 
 #### Graph ####
 ![fcall](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fcall.png)
@@ -1435,9 +1435,9 @@ funcCallNode :=
   ;
 ```
   
-### Set Value Sub-Expression Node ###
+### Set Value Expression Node ###
 
-The `SETVAL` node encodes a set value sub-expression.
+The `SETVAL` node encodes a set value expression.
 
 #### Graph ####
 ![setval](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/setval.png)
