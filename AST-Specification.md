@@ -1236,6 +1236,10 @@ gtEqNode :=
 
 The `IN` node encodes a sub-expression of the form `expr1 IN expr2`.
 
+#### Graph ####
+![in](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/in.png)
+
+#### S-Expression ####
 ```
 inNode :=
   '(' IN left right ')'
