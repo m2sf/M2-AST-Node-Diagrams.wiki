@@ -1120,6 +1120,10 @@ pointer :=
 
 The `NEQ` node encodes a sub-expression of the form `- expr`.
 
+#### Graph ####
+![neg](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neg.png)
+
+#### S-Expression ####
 ```
 negNode :=
   '(' NEG right ')'
