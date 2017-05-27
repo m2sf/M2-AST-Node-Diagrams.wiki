@@ -1117,25 +1117,9 @@ pointer :=
   ;
 ```
 
-### Arithmetic Negation Sub-Expression Node ###
+### Logical Negation Expression Node ###
 
-The `NEG` node encodes a sub-expression of the form `- expr`.
-
-#### Graph ####
-![neg](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neg.png)
-
-#### S-Expression ####
-```
-negNode :=
-  '(' NEG right ')'
-  ;
-
-right : exprNode ;
-```
-
-### Logical Negation Sub-Expression Node ###
-
-The `NOT` node encodes a sub-expression of the form `NOT expr`.
+The `NOT` node encodes an expression of the form `NOT expr`.
 
 #### Graph ####
 ![not](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/not.png)
@@ -1147,9 +1131,37 @@ notNode :=
   ;
 ```
   
-### Equality Sub-Expression Node ###
+### Logical Conjunction Expression Node ###
 
-The `EQ` node encodes a sub-expression of the form `expr1 = expr2`.
+The `AND` node encodes an expression of the form `expr1 AND expr2`.
+
+#### Graph ####
+![and](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/and.png)
+
+#### S-Expression ####
+```
+andNode :=
+  '(' AND left right ')'
+  ;
+```
+
+### Logical Disjunction Expression Node ###
+
+The `OR` node encodes an expression of the form `expr1 OR expr2`.
+
+#### Graph ####
+![or](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/or.png)
+
+#### S-Expression ####
+```
+orNode :=
+  '(' OR left right ')'
+  ;
+```
+
+### Equality Expression Node ###
+
+The `EQ` node encodes an expression of the form `expr1 = expr2`.
 
 #### Graph ####
 ![eq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/eq.png)
@@ -1163,9 +1175,9 @@ eqNode :=
 left : exprNode ;
 ```
 
-### Inequality Sub-Expression Node ###
+### Inequality Expression Node ###
 
-The `NEQ` node encodes a sub-expression of the form `expr1 # expr2`.
+The `NEQ` node encodes an expression of the form `expr1 # expr2`.
 
 #### Graph ####
 ![neq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neq.png)
@@ -1177,9 +1189,9 @@ neqNode :=
   ;
 ```
 
-### Less-Than Sub-Expression Node ###
+### Less-Than Expression Node ###
 
-The `LT` node encodes a sub-expression of the form `expr1 < expr2`.
+The `LT` node encodes an expression of the form `expr1 < expr2`.
 
 #### Graph ####
 ![lt](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/lt.png)
@@ -1191,9 +1203,9 @@ ltNode :=
   ;
 ```
   
-### Less-Than-Or-Equal Sub-Expression Node ###
+### Less-Than-Or-Equal Expression Node ###
 
-The `LTEQ` node encodes a sub-expression of the form `expr1 <= expr2`.
+The `LTEQ` node encodes an expression of the form `expr1 <= expr2`.
 
 #### Graph ####
 ![lteq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/lteq.png)
@@ -1205,9 +1217,9 @@ ltEqNode :=
   ;
 ```
 
-### Greater-Than Sub-Expression Node ###
+### Greater-Than Expression Node ###
 
-The `GT` node encodes a sub-expression of the form `expr1 > expr2`.
+The `GT` node encodes an expression of the form `expr1 > expr2`.
 
 #### Graph ####
 ![gt](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/gt.png)
@@ -1219,9 +1231,9 @@ gtNode :=
   ;
 ```
   
-### Greater-Than-Or-Equal Sub-Expression Node ###
+### Greater-Than-Or-Equal Expression Node ###
 
-The `GTEQ` node encodes a sub-expression of the form `expr1 >= expr2`.
+The `GTEQ` node encodes an expression of the form `expr1 >= expr2`.
 
 #### Graph ####
 ![gteq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/gteq.png)
@@ -1233,9 +1245,9 @@ gtEqNode :=
   ;
 ```
 
-### Set Membership Sub-Expression Node ###
+### Set Membership Expression Node ###
 
-The `IN` node encodes a sub-expression of the form `expr1 IN expr2`.
+The `IN` node encodes an expression of the form `expr1 IN expr2`.
 
 #### Graph ####
 ![in](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/in.png)
@@ -1247,9 +1259,25 @@ inNode :=
   ;
 ```
 
-### Plus Sub-Expression Node ###
+### Arithmetic Negation Expression Node ###
 
-The `PLUS` node encodes a sub-expression of the form `expr1 + expr2`.
+The `NEG` node encodes an expression of the form `- expr`.
+
+#### Graph ####
+![neg](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/neg.png)
+
+#### S-Expression ####
+```
+negNode :=
+  '(' NEG right ')'
+  ;
+
+right : exprNode ;
+```
+
+### Plus Expression Node ###
+
+The `PLUS` node encodes an expression of the form `expr1 + expr2`.
 
 #### Graph ####
 ![plus](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/plus.png)
@@ -1261,9 +1289,9 @@ plusNode :=
   ;
 ```
   
-### Minus Sub-Expression Node ###
+### Minus Expression Node ###
 
-The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
+The `MINUS` node encodes an expression of the form `expr1 - expr2`.
 
 #### Graph ####
 ![minus](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/minus.png)
@@ -1272,16 +1300,6 @@ The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
 ```
 minusNode :=
   '(' MINUS left right ')'
-  ;
-```
-
-### Logical Disjunction Sub-Expression Node ###
-
-The `OR` node encodes a sub-expression of the form `expr1 OR expr2`.
-
-```
-orNode :=
-  '(' OR left right ')'
   ;
 ```
 
@@ -1338,16 +1356,6 @@ The `MOD` node encodes an expression of the form `expr1 MOD expr2`.
 ```
 modulusNode :=
   '(' MOD left right ')'
-  ;
-```
-
-### Logical Conjunction Sub-Expression Node ###
-
-The `AND` node encodes a sub-expression of the form `expr1 AND expr2`.
-
-```
-andNode :=
-  '(' AND left right ')'
   ;
 ```
 
