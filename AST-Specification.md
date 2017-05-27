@@ -1001,6 +1001,10 @@ caseListNode :=
 
 The `CASE` node encodes a case branch within a `CASE` statement.
 
+#### Graph ####
+![case](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/case.png)
+
+#### S-Expression ####
 ```
 caseBranchNode :=
   '(' CASE caseLabelListNode statementSeqNode ')'
