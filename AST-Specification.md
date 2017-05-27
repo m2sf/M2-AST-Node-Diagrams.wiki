@@ -1354,6 +1354,7 @@ The `IDENT` node encodes an identifier.
 identNode :=
   '(' IDENT '"' Ident '"' ')'
   ;
+```
 
 #### Example ####
 ```
