@@ -1052,6 +1052,10 @@ selector :=
 
 The `INDEX` node encodes an array subscript selector.
 
+#### Graph ####
+![index](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/index.png)
+
+#### S-Expression ####
 ```
 arrayIndexNode :=
   '(' INDEX subscript+ ')'
