@@ -2,7 +2,11 @@
 
 The M2C/M2J/M2Sharp compilers encode valid Modula-2 input in memory as an abstract syntax tree (AST).
 
-The AST uses three kinds of nodes.
+The AST uses three kinds of nodes.#### Graph ####
+![in](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/in.png)
+
+#### S-Expression ####
+
 * an `EMPTY` sentinel node
 * non-terminal nodes
 * terminal nodes
@@ -1270,7 +1274,7 @@ The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
 #### S-Expression ####
 ```
 minusNode :=
-  '(' '-' left right ')'
+  '(' MINUS left right ')'
   ;
 ```
 
