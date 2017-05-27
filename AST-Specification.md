@@ -1136,6 +1136,10 @@ right : exprNode ;
 
 The `NOT` node encodes a sub-expression of the form `NOT expr`.
 
+#### Graph ####
+![not](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/not.png)
+
+#### S-Expression ####
 ```
 notNode :=
   '(' NOT right ')'
