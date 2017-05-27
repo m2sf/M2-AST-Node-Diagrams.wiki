@@ -1361,15 +1361,15 @@ modulusNode :=
 
 ### Set Difference Expression Node ###
 
-The `BACKSLASH` node encodes an expression of the form `expr1 \ expr2`.
+The `SETDIFF` node encodes an expression of the form `expr1 \ expr2`.
 
 #### Graph ####
-![backslash](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/backslash.png)
+![setdiff](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/setdiff.png)
 
 #### S-Expression ####
 ```
-modulusNode :=
-  '(' BACKSLASH left right ')'
+setDiffNode :=
+  '(' SETDIFF left right ')'
   ;
 ```
 
