@@ -1029,6 +1029,10 @@ element :=
 
 The `RANGE` node encodes a value range.
 
+#### Graph ####
+![range](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/range.png)
+
+#### S-Expression ####
 ```
 range :=
   '(' RANGE lowerValue upperValue ')'
