@@ -549,6 +549,10 @@ typeIdent :=
 
 The `CONSTP` node encodes a `CONST` parameter within a formal type list.
 
+#### Graph ####
+![constp](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/constp.png)
+
+#### S-Expression ####
 ```
 constAttrFormalTypeNode :=
   '(' CONSTP simpleFormalType ')'
@@ -559,6 +563,10 @@ constAttrFormalTypeNode :=
 
 The `VARP` node encodes a `VAR` parameter within a formal type list.
 
+#### Graph ####
+![varp](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/varp.png)
+
+#### S-Expression ####
 ```
 varAttrFormalTypeNode :=
   '(' VARP simpleFormalType ')'
