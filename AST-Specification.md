@@ -954,6 +954,10 @@ actualParamsNode :=
 
 The `ELSIFSEQ` node encodes an `ELSIF` sequence within an `IF` statement.
 
+#### Graph ####
+![elsifseq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/elsifseq.png)
+
+#### S-Expression ####
 ```
 elsifSeqNode :=
   '(' ELSIFSEQ elsifNode+ ')'
