@@ -1314,14 +1314,26 @@ elementList :=
   ;
 ```
 
-(87) FILENAME -- File Node
 
-Signature: (FILENAME "filename")
+### Filename Node ###
 
+The `FILENAME ` node encodes the filename of the source file.
+
+#### Graph ####
+![filename](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/filename.png)
+
+#### S-Expression ####
+```
 filenameNode :=
   '(' FILENAME '"' filename '"' ')'
   ;
-  
+```
+
+#### Example ####
+```
+(FILENAME "parser.mod")
+```
+
 
 ### Compiler Options Node ###
 
