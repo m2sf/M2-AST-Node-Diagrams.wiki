@@ -1285,23 +1285,31 @@ orNode :=
   ;
 ```
 
-### Asterisk Sub-Expression Node ###
+### Star Expression Node ###
 
-The `ASTERISK` node encodes a sub-expression of the form `expr1 * expr2`.
+The `STAR` node encodes an expression of the form `expr1 * expr2`.
 
+#### Graph ####
+![star](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/star.png)
+
+#### S-Expression ####
 ```
-asteriskNode :=
-  '(' ASTERISK left right ')'
+starNode :=
+  '(' STAR left right ')'
   ;
 ```
   
-### Solidus Sub-Expression Node ###
+### Slash Expression Node ###
 
-The `SOLIDUS` node encodes a sub-expression of the form `expr1 / expr2`.
+The `SLASH` node encodes an expression of the form `expr1 / expr2`.
 
+#### Graph ####
+![slash](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/slash.png)
+
+#### S-Expression ####
 ```
-solidusNode :=
-  '(' SOLIDUS left right ')'
+slashNode :=
+  '(' SLASH left right ')'
   ;
 ```
 
