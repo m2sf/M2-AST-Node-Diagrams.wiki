@@ -1369,7 +1369,7 @@ The `BACKSLASH` node encodes an expression of the form `expr1 \ expr2`.
 #### S-Expression ####
 ```
 modulusNode :=
-  '(' MOD left right ')'
+  '(' BACKSLASH left right ')'
   ;
 ```
 
