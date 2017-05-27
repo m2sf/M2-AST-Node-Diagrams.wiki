@@ -940,6 +940,10 @@ exitStmtNode :=
 
 The `ARGS` node encodes actual parameters in a procedure or function call.
 
+#### Graph ####
+![args](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/args.png)
+
+#### S-Expression ####
 ```
 actualParamsNode :=
   '(' ARGS exprNode+ ')'
