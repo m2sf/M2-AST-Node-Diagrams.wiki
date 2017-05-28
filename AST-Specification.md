@@ -423,7 +423,7 @@ fieldType :=
 
 ### Variant FieldList Sequence Node ###
 
-The `VFLISTSEQ` node encodes a variant field list sequence within a variant record type definition.
+The `VFLISTSEQ` node encodes a field list sequence within a variant record type definition.
 
 #### Graph ####
 ![vflistseq](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vflistseq.png)
@@ -437,7 +437,7 @@ variantFieldListSeqNode :=
   
 ### Variant Field List Node ###
 
-The `VFLIST` node encodes a variant field list within a variant field list sequence.
+The `VFLIST` node encodes a variant field list within a variant record field list sequence.
 
 #### Graph ####
 ![vflist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vflist.png)
