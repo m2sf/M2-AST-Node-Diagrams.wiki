@@ -16,7 +16,7 @@ The sentinel node `EMPTY` is used to encode the absence of an optional sub-node 
 
 Non-terminal nodes are used to encode non-terminal symbols such as modules, imports, definitions, declarations, statements and expressions.
 
-`AST`, `DEFMOD`, `IMPLIST`, `IMPORT`, `UNQIMP`, `DEFLIST`, `CONSTDEF`, `TYPEDEF`, `PROCDEF`, `SUBR`, `ENUM`, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`, `EXTREC`, `VRNTREC`, `INDEXLIST`, `FIELDLISTSEQ`, `FIELDLIST`, `VFLISTSEQ`, `VFLIST`, `VARIANTLIST`, `VARIANT`, `CLABELLIST`, `CLABELS`, `FTYPELIST`, `OPENARRAY`, `CONSTP`, `VARP`, `FPARAMLIST`, `FPARAMS`, `IMPMOD`, `BLOCK`, `DECLLIST`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`, `VSREC`, `VSFIELD`, `EXPORT`, `QUALEXP`, `STMTSEQ`, `ASSIGN`, `PCALL`, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`, `ARGS`, `ELSIFSEQ`, `ELSIF`, `CASELIST`, `CASE`, `FIELD`, `INDEX`, `DESIG`, `DEREF`, `NEG`, `NOT`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`, `PLUS`, `MINUS`, `OR`, `ASTERISK`, `SOLIDUS`, `DIV`, `MOD`, `AND`, `FCALL`, `SETVAL`.
+`AST`, `DEFMOD`, `IMPLIST`, `IMPORT`, `UNQIMP`, `DEFLIST`, `CONSTDEF`, `TYPEDEF`, `PROCDEF`, `SUBR`, `ENUM`, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`, `EXTREC`, `VRNTREC`, `INDEXLIST`, `FIELDLISTSEQ`, `FIELDLIST`, `VFLISTSEQ`, `VFLIST`, `VARIANTLIST`, `VARIANT`, `CLABELLIST`, `CLABELS`, `FTYPELIST`, `OPENARRAY`, `CONSTP`, `VARP`, `FPARAMLIST`, `FPARAMS`, `IMPMOD`, `BLOCK`, `DECLLIST`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`, `VSR`, `VSFIELD`, `EXPORT`, `QUALEXP`, `STMTSEQ`, `ASSIGN`, `PCALL`, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`, `ARGS`, `ELSIFSEQ`, `ELSIF`, `CASELIST`, `CASE`, `FIELD`, `INDEX`, `DESIG`, `DEREF`, `NEG`, `NOT`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`, `PLUS`, `MINUS`, `OR`, `ASTERISK`, `SOLIDUS`, `DIV`, `MOD`, `AND`, `FCALL`, `SETVAL`.
 
 #### Terminal Nodes ####
 
@@ -724,12 +724,12 @@ exportList :=
 The `VSR` node encodes a variable size record type declaration.
 
 #### Graph ####
-![vsrec](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vsrec.png)
+![vsr](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vsr.png)
 
 #### S-Expression ####
 ```
 vsrTypeNode :=
-  '(' VSREC fieldListSeqNode varSizeFieldNode ')'
+  '(' VSR fieldListSeqNode varSizeFieldNode ')'
   ;
 ```
 
@@ -737,6 +737,10 @@ vsrTypeNode :=
 
 The `VSFIELD` node encodes the indeterminate field of a variable size record type.
 
+#### Graph ####
+![vsfield](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vsfield.png)
+
+#### S-Expression ####
 ```
 varSizeFieldNode :=
   '(' VSFIELD varSizeField determinantField varSizeFieldType ')'
