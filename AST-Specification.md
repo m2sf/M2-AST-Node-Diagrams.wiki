@@ -535,6 +535,10 @@ attrFormalType :=
 
 The `OPENARRAY` node encodes an open array parameter within a formal type list.
 
+#### Graph ####
+![openarray](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/openarray.png)
+
+#### S-Expression ####
 ```
 openArrayTypeNode :=
   '(' OPENARRAY typeIdent ')'
