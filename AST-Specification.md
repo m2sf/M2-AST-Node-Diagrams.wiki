@@ -495,6 +495,10 @@ caseLabelListNode :=
 
 The `CLABELS` node encodes start and end labels within a case label list.
 
+#### Graph ####
+![clabels](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/clabels.png)
+
+#### S-Expression ####
 ```
 caseLabelsNode :=
   '(' CLABELS startLabel endLabel ')'
