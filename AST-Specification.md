@@ -1574,40 +1574,87 @@ qualidentNode :=
 ```
 (QUALIDENT "foo" "bar" ...)
 ```
-  
-(92) INTVAL -- Whole Number Value Node
 
-Signature: (INTVAL 12345) | (INTVAL #0x7FFF)
 
+### Whole Number Value Node ###
+
+The `INTVAL` node encodes a whole number value.
+
+#### Graph ####
+![intval](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/intval.png)
+
+#### S-Expression ####
+```
 intValNode :=
   '(' INTVAL ( lexeme | '#' lexeme ) ')'
   ;
-  
-  
-(93) REALVAL -- Real Number Value Node
+```
 
-Signature: (REALVAL 1.23e45)
+#### Examples ####
+```
+(INTVAL 12345)
+(INTVAL #0x7FFF)
+```
 
+
+### Real Number Value Node ###
+
+The `REALVAL` node encodes a real number value.
+
+#### Graph ####
+![realval](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/realval.png)
+
+#### S-Expression ####
+```
 realValNode :=
   '(' REALVAL lexeme ')'
   ;
-  
-  
-(94) CHRVAL -- Character Code Value Node
+```
 
-Signature: (CHRVAL #0u7F)
+#### Examples ####
+```
+(REALVAL 1.234)
+(REALVAL 5.678e9)
+```
 
+
+### Character Code Value Node ###
+
+The `CHRVAL` node encodes a character code value.
+
+#### Graph ####
+![chrval](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/chrval.png)
+
+#### S-Expression ####
+```
 chrValNode :=
   '(' CHRVAL '#' lexeme ')'
   ;
-  
-  
-(95) QUOTEDVAL -- Quoted Character or String Value Node
+```
 
-Signature: (QUOTEDVAL "quoted character or string")
+#### Example ####
+```
+(CHRVAL #0u7F)
+```
 
+
+### Quoted Character or String Value Node ###
+
+The `QUOTEDVAL` node encodes a quoted character or string value.
+
+#### Graph ####
+![quotedval](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/quotedval.png)
+
+#### S-Expression ####
+```
 quotedValNode :=
   '(' QUOTEDVAL '"' lexeme '"' ')'
   ;
+```
+  
+#### Example ####
+```
+(QUOTEDVAL "quoted character or string")
+```
 
 +++
