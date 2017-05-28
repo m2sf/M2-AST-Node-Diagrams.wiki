@@ -1465,15 +1465,15 @@ The `SETVAL` node encodes a set value expression.
 #### S-Expression ####
 ```
 setValNode :=
-  '( SETVAL setTypeIdent elementList ')'
-  ;
-
-setTypeIdent :=
-  ident | qualident | emptyNode
+  '( SETVAL elementList setTypeIdent ')'
   ;
 
 elementList :=
   actualParams | emptyNode
+  ;
+
+setTypeIdent :=
+  ident | qualident | emptyNode
   ;
 ```
 
