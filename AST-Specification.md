@@ -611,11 +611,7 @@ The `IMPMOD` node encodes an implementation module.
 #### S-Expression ####
 ```
 impModuleNode :=
-  '(' IMPMOD moduleIdent priority importListNode blockNode ')'
-  ;
-
-priority :=
-  exprNode | emptyNode
+  '(' IMPMOD moduleIdent importListNode blockNode ')'
   ;
 ```
   
