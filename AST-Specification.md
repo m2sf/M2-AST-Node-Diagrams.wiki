@@ -471,6 +471,10 @@ variantList :=
 
 The `VARIANT` node encodes a variant within a variant list.
 
+#### Graph ####
+![variant](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/variant.png)
+
+#### S-Expression ####
 ```
 variantNode :=
   '(' VARIANT caseLabelListNode fieldListSeqNode ')'
