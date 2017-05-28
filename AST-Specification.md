@@ -711,7 +711,7 @@ The `MODDECL` node encodes a local module declaration.
 #### S-Expression ####
 ```
 modDeclNode :=
-  '(' MODDECL moduleIdent priority importListNode exportList blockNode ')'
+  '(' MODDECL moduleIdent importListNode exportList blockNode ')'
   ;
 
 exportList :=
