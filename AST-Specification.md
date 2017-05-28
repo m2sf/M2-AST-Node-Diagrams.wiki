@@ -431,10 +431,14 @@ variantFieldListSeqNode :=
   ;
 ```
   
-### Variant FieldList Node ###
+### Variant Field List Node ###
 
 The `VFLIST` node encodes a variant field list within a variant field list sequence.
 
+#### Graph ####
+![vflist](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/vflist.png)
+
+#### S-Expression ####
 ```
 variantFieldListNode :=
   '(' VFLIST caseIdent caseType variantList defaultFieldListSeq ')'
