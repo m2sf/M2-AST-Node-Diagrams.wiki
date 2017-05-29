@@ -923,7 +923,20 @@ The `STMTSEQ` node encodes a statement sequence.
 statementSeqNode :=
   '(' STMTSEQ statementNode+ ')'
   ;
+```
 
+
+### Statement Nodes ###
+
+There are eleven types of import nodes:
+
+`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+
+![stmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/stmt-label.png)
+
+![loopstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopstmt-label.png)
+
+```
 statementNode :=
   assignmentNode | procCallNode | returnStmtNode | withStmtNode | ifStmtNode |
   caseStmtNode | loopStmtNode | whileStmtNode | repeatStmtNode | forStmtNode |
