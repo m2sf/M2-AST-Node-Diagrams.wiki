@@ -205,19 +205,10 @@ The `TYPEDEF` node encodes a type definition.
 #### Graph ####
 ![typedef](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/typedef.png)
 
-![type](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type.png)
-
-
 #### S-Expression ####
 ```
 typeDefNode :=
   '(' TYPEDEF identNode ( typeNode | emptyNode ) ')'
-  ;
-
-typeNode :=
-  identNode | qualidentNode |
-  subrTypeNode | enumTypeNode | setTypeNode | arrayTypeNode | recTypeNode |
-  extRecTypeNode | vrntRecTypeNode | pointerTypeNode | procTypeNode
   ;
 ```
   
@@ -238,6 +229,24 @@ formalParamList :=
   formalParamListNode | emptyNode
   ;
 ```  
+
+
+### Type Nodes ###
+
+There are eleven nodes that may represent the definition part of a type definition or an anonymous type. 
+
+`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `EXTREC`, `VRNTREC`, `POINTER`, `PROCTYPE`.
+
+![type-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type-label.png)
+
+```
+typeNode :=
+  identNode | qualidentNode |
+  subrTypeNode | enumTypeNode | setTypeNode | arrayTypeNode | recTypeNode |
+  extRecTypeNode | vrntRecTypeNode | pointerTypeNode | procTypeNode
+  ;
+```
+
 
 ### Subrange Type Definition Node ###
 
