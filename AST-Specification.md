@@ -260,6 +260,26 @@ fieldType :=
   ;
 ```
 
+There are three nodes that may represent the type definition part of a derived type.
+
+`IDENT`, `QUALIDENT`, `SUBR`.
+
+![derivedtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/derivedtype-label.png)
+
+```
+derivedType :=
+  identNode | qualidentNode | subrTypeNode
+  ;
+```
+
+![recordtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/recordtype-label.png)
+
+```
+recordType :=
+  recTypeNode | extRecTypeNode | vrntRecTypeNode
+  ;
+```
+
 
 ### Subrange Type Definition Node ###
 
