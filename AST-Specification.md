@@ -1359,7 +1359,9 @@ pointer :=
 
 There are 25 nodes that may represent expressions or sub-expressions:
 
-`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+`NOT`, `AND `, `OR`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`,
+`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`,
+`DESIG `, `FCALL `, `SETVAL `, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
 
 ![expr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/expr-label.png)
 
