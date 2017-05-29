@@ -191,7 +191,7 @@ There are four types of definition nodes:
 
 `CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
 
-![definition](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition.png)
+![definition-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition-label.png)
 
 ```
   
@@ -774,7 +774,18 @@ The `DECLLIST` node encodes one or more declarations within a block.
 declarationListNode :=
   '(' DECLLIST declarationNode+ ')'
   ;
+```
 
+
+### Declaration Nodes ###
+
+There are five types of declaration nodes:
+
+`CONSTDEF`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`.
+
+![declaration-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/declaration-label.png)
+
+```
 declarationNode :=
   constDefNode | typeDeclNode | varDeclNode | procDeclNode | modDeclNode
   ;
