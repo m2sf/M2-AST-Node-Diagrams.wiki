@@ -1378,7 +1378,8 @@ There are 25 nodes that may represent expressions or sub-expressions:
 
 ```
 expr :=
-  boolExpr | relationalExpr | arithmeticExpr | DESIG | FCALL | SETVAL | literalValue
+  boolExpr | relationalExpr | arithmeticExpr |
+  DESIG | FCALL | SETVAL | literalValue
   ;
 ```
 
