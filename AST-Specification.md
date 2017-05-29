@@ -1111,13 +1111,17 @@ upperValue := expr ;
 
 The `FIELD` node encodes a record field selector.
 
+#### Graph ####
+![field](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/field.png)
+
+#### S-Expression ####
 ```
 fieldSelectorNode :=
   '(' FIELD selector ')'
   ;
 
 selector :=
-  identNode | qualidentNode | designatorNode
+  qualidentNode | designatorNode
   ;
 ```
 
