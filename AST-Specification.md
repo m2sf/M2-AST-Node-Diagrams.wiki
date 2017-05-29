@@ -247,6 +247,19 @@ typeNode :=
   ;
 ```
 
+There are nine nodes that may represent the type definition part of a field definition or array base type. 
+
+`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`.
+
+![fieldtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fieldtype-label.png)
+
+```
+fieldType :=
+  identNode | qualidentNode | subrTypeNode | enumTypeNode | setTypeNode |
+  arrayTypeNode | recTypeNode | pointerTypeNode | procTypeNode
+  ;
+```
+
 
 ### Subrange Type Definition Node ###
 
@@ -441,11 +454,6 @@ The `FIELDLIST` node encodes a non-variant field list within a field list sequen
 ```
 fieldListNode :=
   '(' FIELDLIST identListNode fieldType ')'
-  ;
-
-fieldType :=
-  identNode | qualidentNode | subrTypeNode | enumTypeNode | setTypeNode |
-  arrayTypeNode | recTypeNode | pointerTypeNode | procTypeNode
   ;
 ```
 
