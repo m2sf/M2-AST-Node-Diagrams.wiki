@@ -1163,11 +1163,11 @@ designatorNode :=
   ;
 
 head :=
-  identNode | qualidentNode | derefNode
+  qualidentNode | derefNode
   ;
 
 tail :=
-  fieldSelectorNode | arrayIndexNode
+  fieldSelectorNode | arrayIndexNode | emptyNode
   ;
 ```
 
