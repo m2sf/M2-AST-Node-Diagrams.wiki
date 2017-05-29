@@ -453,7 +453,7 @@ caseIdent :=
   ;
 
 caseType :=
-  identNode | qualidentNode
+  qualidentNode
   ;
 
 defaultFieldListSeq :=
