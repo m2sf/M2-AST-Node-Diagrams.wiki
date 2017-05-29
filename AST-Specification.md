@@ -354,7 +354,7 @@ extRecTypeNode :=
   ;
 
 recBaseType :=
-  identNode | qualidentNode
+  qualidentNode
   ;
 ```
 
