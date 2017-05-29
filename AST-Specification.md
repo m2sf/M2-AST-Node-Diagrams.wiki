@@ -34,7 +34,7 @@ AST nodes are represented graphically as follows:
 
 #### Non-Terminal Nodes ####
 
-Nodes are represented by rectangular boxes. Connections to subnodes are represented by arrows.
+Nodes are represented by rectangular boxes. Arrows indicate subnode connections.
 
 ![node-legend](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/node-legend.png)
 
