@@ -270,7 +270,7 @@ setTypeNode :=
   ;
 
 countableType :=
-  identNode | qualidentNode | subrTypeNode | enumTypeNode
+  qualidentNode | subrTypeNode | enumTypeNode
   ; 
 ```  
 
