@@ -936,7 +936,7 @@ There are eleven types of statement nodes:
 
 ```
 statementNode :=
-  ASSIGN | PCALL | RETURN | WITH | IF | SWITCH | LOOP | WHILE | REPEAT | FORTO | EXIT
+  ASSIGN | controlStmt | WITH
   ;
 ```
 
@@ -946,7 +946,7 @@ Nine statement nodes represent control statements:
 
 ```
 controlStmt :=
-  PCALL | RETURN | IF | SWITCH | loopCtrlStatement
+  PCALL | RETURN | IF | SWITCH | loopCtrlStmt
   ;
 ```
 
