@@ -117,6 +117,16 @@ import :=
   ;
 ```
 
+
+### Import Nodes ###
+
+There are two types of import nodes:
+
+`IMPORT`, `UNQIMP `.
+
+![imp-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/imp-label.png)
+
+
 ### Qualified Import Node ###
 
 The `IMPORT` node encodes a qualified import directive.
