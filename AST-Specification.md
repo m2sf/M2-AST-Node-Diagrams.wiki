@@ -936,19 +936,27 @@ There are eleven types of statement nodes:
 
 ```
 statementNode :=
-  assignmentNode | procCallNode | returnStmtNode | withStmtNode | ifStmtNode |
-  caseStmtNode | loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode |
-  exitStmtNode
+  ASSIGN | PCALL | RETURN | WITH | IF | SWITCH | LOOP | WHILE | REPEAT | FORTO | EXIT
   ;
 ```
 
-There are four loop statement nodes:
+Nine statement nodes represent control statements:
 
-![loopstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopstmt-label.png)
+![ctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ctrlstmt-label.png)
 
 ```
-loopStatement :=
-  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode
+controlStmt :=
+  PCALL | RETURN | IF | SWITCH | loopCtrlStatement
+  ;
+```
+
+Five statement nodes represent loop control statements:
+
+![loopctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopctrlstmt-label.png)
+
+```
+loopCtrlStatement :=
+  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | EXIT
   ;
 ```
 
