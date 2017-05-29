@@ -1355,6 +1355,69 @@ pointer :=
 ```
 
 
+### Expression Nodes ###
+
+There are 25 nodes that may represent expressions or sub-expressions:
+
+`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+
+![expr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/expr-label.png)
+
+```
+expr :=
+  boolExpr | relationalExpr | arithmeticExpr | DESIG | FCALL | SETVAL | literalValue
+  ;
+```
+
+There are three boolean expression nodes:
+
+`NOT`, `AND`, `OR`.
+
+![boolexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/boolexpr-label.png)
+
+```
+boolExpr :=
+  NOT | AND | OR
+  ;
+```
+
+There are seven relational expression nodes:
+
+`EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`.
+
+![relexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/relexpr-label.png)
+
+```
+relationalExpr :=
+  EQ | NEQ | LT | LTEQ | GT | GTEQ | IN
+  ;
+```
+
+There are eight arithmetic expression nodes:
+
+`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`.
+
+![arithmexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/arithmexpr-label.png)
+
+```
+arithmeticExpr :=
+  NEG | PLUS | MINUS | STAR | SLASH | DIV | MOD | SETDIFF
+  ;
+```
+
+There are four literal value expression nodes:
+
+`INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+
+![litval-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/litval-label.png)
+
+```
+literalValue :=
+  INTVAL | REALVAL | CHRVAL | QUOTEDVAL
+  ;
+```
+
+
 ### Logical Negation Expression Node ###
 
 The `NOT` node encodes an expression of the form `NOT expr`.
