@@ -8,9 +8,11 @@ The AST uses three kinds of nodes.
 * non-terminal nodes
 * terminal nodes
 
+
 #### The Sentinel Node ####
 
 The sentinel node `EMPTY` is used to encode the absence of an optional sub-node in non-terminal nodes.
+
 
 #### Non-Terminal Nodes ####
 
@@ -18,11 +20,13 @@ Non-terminal nodes are used to encode non-terminal symbols such as modules, impo
 
 `AST`, `DEFMOD`, `IMPLIST`, `IMPORT`, `UNQIMP`, `DEFLIST`, `CONSTDEF`, `TYPEDEF`, `PROCDEF`, `SUBR`, `ENUM`, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`, `EXTREC`, `VRNTREC`, `INDEXLIST`, `FIELDLISTSEQ`, `FIELDLIST`, `VFLISTSEQ`, `VFLIST`, `VARIANTLIST`, `VARIANT`, `CLABELLIST`, `CLABELS`, `FTYPELIST`, `OPENARRAY`, `CONSTP`, `VARP`, `FPARAMLIST`, `FPARAMS`, `IMPMOD`, `BLOCK`, `DECLLIST`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`, `VSR`, `VSFIELD`, `EXPORT`, `QUALEXP`, `STMTSEQ`, `ASSIGN`, `PCALL`, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`, `ARGS`, `ELSIFSEQ`, `ELSIF`, `CASELIST`, `CASE`, `FIELD`, `INDEX`, `DESIG`, `DEREF`, `NOT`, `AND`, `OR`, `NEG`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`, `FCALL`, `SETVAL`.
 
+
 #### Terminal Nodes ####
 
 Terminal nodes are used to encode terminal symbols such as filenames, options, identifiers, integer literals, real number literals, character code and quoted literals.
 
 `IDENT`, `QUALIDENT`, `IDENTLIST`, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`, `FILENAME`, `OPTIONS`.
+
 
 ### Serialised Representation ###
 
@@ -34,9 +38,11 @@ where the actual number of sub-nodes is dependent on the node type.
 
 This form of tree representation is called an S-expression.
 
+
 ## AST Node Reference ##
 
 The structure of the AST used by M2Sharp is described below in S-expression format.
+
 
 ### Empty Node ###
 
@@ -52,6 +58,7 @@ emptyNode :=
   '(' EMPTY ')'
   ;
 ```
+
 
 ### Root Node ###
 
@@ -74,6 +81,7 @@ compilationUnit :=
   defModuleNode | impModuleNode
   ;
 ```
+
 
 ### Definition Module Node ###
 
@@ -99,6 +107,7 @@ definitionList :=
   ;
 ```
 
+
 ### Import List Node ###
 
 The `IMPLIST` node encodes the entirety of import directives in a module.
@@ -111,10 +120,6 @@ The `IMPLIST` node encodes the entirety of import directives in a module.
 importListNode :=
   '(' IMPLIST import+ ')'
   ;
-
-import :=
-  importNode | unqImportNode
-  ;
 ```
 
 
@@ -125,6 +130,12 @@ There are two types of import nodes:
 `IMPORT`, `UNQIMP `.
 
 ![imp-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/imp-label.png)
+
+```
+import :=
+  importNode | unqImportNode
+  ;
+```
 
 
 ### Qualified Import Node ###
@@ -143,6 +154,7 @@ importNode :=
 identList := identListNode ; /* terminal node */
 ```
 
+
 ### Unqualified Import Node ###
 
 The `UNQIMP` node encodes an unqualified import directive.
@@ -157,6 +169,7 @@ unqImportNode :=
   ;
 ```
 
+
 ### Definition List Node ###
 
 The `DEFLIST` node encodes one or more definitions.
@@ -169,11 +182,8 @@ The `DEFLIST` node encodes one or more definitions.
 definitionListNode :=
   '(' DEFLIST definition+ ')'
   ;
-  
-definition :=
-  constDefNode | typeDefNode | varDeclNode | ProcDefNode
-  ;
 ```
+
 
 ### Definition Nodes ###
 
@@ -182,6 +192,13 @@ There are four types of definition nodes:
 `CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
 
 ![definition](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition.png)
+
+```
+  
+definition :=
+  constDefNode | typeDefNode | varDeclNode | ProcDefNode
+  ;
+```
 
 
 ### Constant Definition Node ###
