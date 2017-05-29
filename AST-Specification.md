@@ -30,7 +30,7 @@ Terminal nodes are used to encode terminal symbols such as filenames, options, i
 
 ### Graphical Representation ###
 
-Any AST node may be represented graphically as follows:
+AST nodes are represented graphically as follows:
 
 #### Non-Terminal Nodes ####
 
