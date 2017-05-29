@@ -165,6 +165,15 @@ definition :=
   ;
 ```
 
+### Definition Nodes ###
+
+There are four types of definition nodes:
+
+`CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
+
+![definition](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition.png)
+
+
 ### Constant Definition Node ###
 
 The `CONSTDEF` node encodes a constant definition.
