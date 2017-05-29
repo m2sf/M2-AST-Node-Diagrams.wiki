@@ -919,7 +919,7 @@ The `SWITCH` node encodes a `CASE` statement.
 #### S-Expression ####
 ```
 caseStmtNode :=
-  '(' SWITCH exprNode caseListNode elseBranch ')'
+  '(' SWITCH designator caseListNode elseBranch ')'
   ;
 ```
 
