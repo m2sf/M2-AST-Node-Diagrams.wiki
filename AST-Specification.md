@@ -911,9 +911,9 @@ varSizeFieldNode :=
   '(' VSFIELD varSizeField determinantField varSizeFieldType ')'
   ;
 
-varSizeField := IdentNode ; /* terminal node */
+varSizeField := identNode ; /* terminal node */
 
-determinantField := IdentNode ; /* terminal node */
+determinantField := identNode ; /* terminal node */
 
 varSizeFieldType := qualidentNode ; /* terminal node */
 ```
