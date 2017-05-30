@@ -70,7 +70,7 @@ This form of tree representation is called an S-expression.
 
 ## AST Node Reference ##
 
-The structure of the AST used by M2Sharp is described below in S-expression format.
+The structure of the AST used by M2Sharp is described below.
 
 
 ### Empty Node ###
