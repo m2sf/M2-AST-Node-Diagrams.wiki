@@ -270,12 +270,14 @@ The `PROCDEF` node encodes a procedure definition.
 #### S-Expression ####
 ```
 procDefNode :=
-  '(' PROCDEF identNode formalParamList returnType ')'
+  '(' PROCDEF identNode formalParamList returnedType ')'
   ;
 
 formalParamList :=
   formalParamListNode | emptyNode
   ;
+
+returnedType := qualident ; /* terminal node */
 ```  
 
 
@@ -295,7 +297,7 @@ typeNode :=
   ;
 ```
 
-There are nine nodes that may represent the type definition part of a field definition or array base type. 
+Nine nodes may represent the type definition part of a field definition or an array base type. 
 
 `IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`.
 
@@ -308,7 +310,7 @@ fieldType :=
   ;
 ```
 
-There are three nodes that may represent the type definition part of a derived type.
+Three nodes may represent the type definition part of a derived type.
 
 `IDENT`, `QUALIDENT`, `SUBR`.
 
@@ -320,7 +322,7 @@ derivedType :=
   ;
 ```
 
-There are three nodes that represent the type definition part of a record type.
+Three nodes represent the type definition part of a record type.
 
 `RECORD`, `EXTREC`, `VRNTREC`.
 
