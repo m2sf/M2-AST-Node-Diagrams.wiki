@@ -277,7 +277,7 @@ formalParamList :=
   formalParamListNode | emptyNode
   ;
 
-returnedType := qualident ; /* terminal node */
+returnedType := qualidentNode ; /* terminal node */
 ```  
 
 
@@ -353,7 +353,7 @@ lowerBound := exprNode ;
 upperBound := exprNode ;
 
 subrBaseType :=
-  identNode | qualidentNode | emptyNode
+  qualidentNode | emptyNode
   ;
 ```
 
