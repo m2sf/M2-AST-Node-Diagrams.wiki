@@ -11,7 +11,7 @@ The AST uses three kinds of nodes.
 
 #### The Sentinel Node ####
 
-The sentinel node [`EMPTY`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#empty-node),
+The sentinel node [`EMPTY`](#empty-node),
 is used to encode the absence of an optional sub-node in non-terminal nodes.
 
 
