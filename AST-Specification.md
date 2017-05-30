@@ -457,7 +457,7 @@ formalTypeList :=
   ;
 
 returnedType :=
-   identNode | qualidentNode | emptyNode
+   qualidentNode | emptyNode
    ;
 ```
 
@@ -475,9 +475,7 @@ extRecTypeNode :=
   '(' EXTREC recBaseType fieldListSeqNode ')'
   ;
 
-recBaseType :=
-  qualidentNode
-  ;
+recBaseType := qualidentNode ; /* terminal node */
 ```
 
 
@@ -575,9 +573,7 @@ caseIdent :=
   identNode | emptyNode
   ;
 
-caseType :=
-  qualidentNode
-  ;
+caseType := qualidentNode ; /* terminal node */
 
 defaultFieldListSeq :=
   fieldListSeqNode | emptyNode
@@ -645,7 +641,9 @@ caseLabelsNode :=
 
 startLabel := exprNode ;
 
-endLabel :=  exprNode | emptyNode ;
+endLabel :=
+  exprNode | emptyNode
+  ;
 ```
 
 
@@ -689,9 +687,7 @@ openArrayTypeNode :=
   '(' OPENARRAY typeIdent ')'
   ;
 
-typeIdent :=
-  identNode | qualidentNode
-  ;
+typeIdent := qualidentNode ; /* terminal node */
 ```
 
 
@@ -915,11 +911,11 @@ varSizeFieldNode :=
   '(' VSFIELD varSizeField determinantField varSizeFieldType ')'
   ;
 
-varSizeField := IdentNode ;
+varSizeField := IdentNode ; /* terminal node */
 
-determinantField := IdentNode ;
+determinantField := IdentNode ; /* terminal node */
 
-varSizeFieldType := qualidentNode ;
+varSizeFieldType := qualidentNode ; /* terminal node */
 ```
 
 
@@ -978,7 +974,7 @@ There are eleven types of statement nodes:
 
 ```
 statementNode :=
-  ASSIGN | controlStmt | WITH
+  assignmentNode | controlStmt | withStmtNode
   ;
 ```
 
@@ -988,7 +984,7 @@ Nine statement nodes represent control statements:
 
 ```
 controlStmt :=
-  PCALL | RETURN | IF | SWITCH | loopCtrlStmt
+  procCallNode | returnStmtNode | ifStmtNode | caseStmtNode | loopCtrlStmt
   ;
 ```
 
@@ -998,7 +994,7 @@ Five statement nodes represent loop control statements:
 
 ```
 loopCtrlStatement :=
-  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | EXIT
+  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | exitStmtNode
   ;
 ```
 
@@ -1169,7 +1165,7 @@ The `FORTO` node encodes a `FOR` statement.
 
 #### S-Expression ####
 ```
-forStmtNode :=
+forToStmtNode :=
   '(' FORTO identNode startValue endValue stepValue statementSeqNode ')'
   ;
 
@@ -1305,9 +1301,9 @@ range :=
   '(' RANGE lowerValue upperValue ')'
   ;
 
-lowerValue := expr ;
+lowerValue := exprNode ;
 
-upperValue := expr ;
+upperValue := exprNode ;
 ```
 
 
@@ -1344,14 +1340,6 @@ arrayIndexNode :=
   ;
 
 subscript := exprNode ;
-
-exprNode :=
-  negNode |  notNode | eqNode | neqNode | ltNode | ltEqNode | gtNode |
-  gtEqNode | inNode | plusNode | minusNode | orNode | asteriskNode |
-  solidusNode | divNode | modulusNode | andNode | designator |
-  intValNode | realValNode | chrValNode | quotedValNode |
-  funcCallNode | setValNode
-  ;
 ```
 
 
@@ -1410,9 +1398,10 @@ There are 25 nodes that may represent expressions or sub-expressions:
 ```
 expr :=
   boolExpr | relationalExpr | arithmeticExpr |
-  DESIG | FCALL | SETVAL | literalValue
+  designator | funcCallNode | setValNode | literalValue
   ;
 ```
+
 
 There are three boolean expression nodes:
 
@@ -1422,7 +1411,7 @@ There are three boolean expression nodes:
 
 ```
 boolExpr :=
-  NOT | AND | OR
+  notNode | andNode | orNode
   ;
 ```
 
@@ -1434,7 +1423,7 @@ There are seven relational expression nodes:
 
 ```
 relationalExpr :=
-  EQ | NEQ | LT | LTEQ | GT | GTEQ | IN
+  eqNode | neqNode | ltNode | ltEqNode | gtNode | gtEqNode | inNode
   ;
 ```
 
@@ -1446,7 +1435,8 @@ There are eight arithmetic expression nodes:
 
 ```
 arithmeticExpr :=
-  NEG | PLUS | MINUS | STAR | SLASH | DIV | MOD | SETDIFF
+  negNode | plusNode | minusNode | starNode | slashNode |
+  divNode | modulusNode | setDiffNode
   ;
 ```
 
@@ -1458,7 +1448,7 @@ There are four literal value expression nodes:
 
 ```
 literalValue :=
-  INTVAL | REALVAL | CHRVAL | QUOTEDVAL
+  intValNode | realValNode | chrValNode | quotedValNode
   ;
 ```
 
