@@ -11,7 +11,8 @@ The AST uses three kinds of nodes.
 
 #### The Sentinel Node ####
 
-The sentinel node `EMPTY` is used to encode the absence of an optional sub-node in non-terminal nodes.
+The sentinel node [`EMPTY`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#empty-node),
+is used to encode the absence of an optional sub-node in non-terminal nodes.
 
 
 #### Non-Terminal Nodes ####
@@ -104,7 +105,7 @@ Non-terminal nodes are used to encode non-terminal symbols such as modules, impo
 [`MOD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#remainder-of-euclidean-division-expression-node),
 [`SETDIFF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-difference-expression-node),
 [`FCALL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#function-call-expression-node),
-[`SETVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-value-expression-node),
+[`SETVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-value-expression-node).
 
 
 #### Terminal Nodes ####
@@ -119,7 +120,7 @@ Terminal nodes are used to encode terminal symbols such as filenames, options, i
 [`INTVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#whole-number-value-node),
 [`REALVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#real-number-value-node),
 [`CHRVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#character-code-value-node),
-[`QUOTEDVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#quoted-character-or-string-value-node),
+[`QUOTEDVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#quoted-character-or-string-value-node).
 
 
 ### Graphical Representation ###
@@ -250,7 +251,8 @@ importListNode :=
 
 There are two types of import nodes:
 
-`IMPORT`, `UNQIMP `.
+[`IMPORT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#qualified-import-node),
+[`UNQIMP`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#unqualified-import-node).
 
 ![imp-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/imp-label.png)
 
@@ -312,7 +314,10 @@ definitionListNode :=
 
 There are four types of definition nodes:
 
-`CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
+[`CONSTDEF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#constant-definition-node),
+[`TYPEDEF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#type-definition-node),
+[`VARDECL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#variable-declaration-node),
+[`PROCDEF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-definition-node).
 
 ![definition-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition-label.png)
 
@@ -379,7 +384,17 @@ returnedType := qualidentNode ; /* terminal node */
 
 There are eleven nodes that may represent the definition part of a type definition or an anonymous type. 
 
-`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `EXTREC`, `VRNTREC`, `POINTER`, `PROCTYPE`.
+[`IDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#identifier-node),
+[`QUALIDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#qualified-identifier-node),
+[`SUBR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#subrange-type-definition-node),
+[`ENUM`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#enumeration-type-definition-node),
+[`SET`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-type-definition-node),
+[`ARRAY`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#array-type-definition-node),
+[`RECORD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#simple-record-type-definition-node),
+[`EXTREC`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#extensible-record-type-definition-node),
+[`VRNTREC`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#variant-record-type-definition-node),
+[`POINTER`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#pointer-type-definition-node),
+[`PROCTYPE`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-type-definition-node).
 
 ![type-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type-label.png)
 
@@ -393,7 +408,15 @@ typeNode :=
 
 Nine nodes may represent the type definition part of a field definition or an array base type. 
 
-`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`.
+[`IDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#identifier-node),
+[`QUALIDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#qualified-identifier-node),
+[`SUBR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#subrange-type-definition-node),
+[`ENUM`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#enumeration-type-definition-node),
+[`SET`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-type-definition-node),
+[`ARRAY`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#array-type-definition-node),
+[`RECORD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#simple-record-type-definition-node),
+[`POINTER`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#pointer-type-definition-node),
+[`PROCTYPE`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-type-definition-node).
 
 ![fieldtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fieldtype-label.png)
 
@@ -406,7 +429,9 @@ fieldType :=
 
 Three nodes may represent the type definition part of a derived type.
 
-`IDENT`, `QUALIDENT`, `SUBR`.
+[`IDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#identifier-node),
+[`QUALIDENT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#qualified-identifier-node),
+[`SUBR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#subrange-type-definition-node).
 
 ![derivedtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/derivedtype-label.png)
 
@@ -418,7 +443,9 @@ derivedType :=
 
 Three nodes represent the type definition part of a record type.
 
-`RECORD`, `EXTREC`, `VRNTREC`.
+[`RECORD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#simple-record-type-definition-node),
+[`EXTREC`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#extensible-record-type-definition-node),
+[`VRNTREC`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#variant-record-type-definition-node).
 
 ![recordtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/recordtype-label.png)
 
@@ -902,7 +929,11 @@ declarationListNode :=
 
 There are five types of declaration nodes:
 
-`CONSTDEF`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`.
+[`CONSTDEF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#constant-definition-node),
+[`TYPEDECL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#type-declaration-node),
+[`VARDECL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#variable-declaration-node),
+[`PROC`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-declaration-node),
+[`MODDECL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#module-declaration-node).
 
 ![declaration-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/declaration-label.png)
 
@@ -1062,7 +1093,17 @@ statementSeqNode :=
 
 There are eleven types of statement nodes:
 
-`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+[`ASSIGN`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#assignment-node),
+[`PCALL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-call-node),
+[`RETURN`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#return-statement-node),
+[`WITH`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#with-statement-node),
+[`IF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#if-statement-node),
+[`SWITCH`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#case-statement-node),
+[`LOOP`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#loop-statement-node),
+[`WHILE`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#while-statement-node),
+[`REPEAT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#repeat-statement-node),
+[`FORTO`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#for-statement-node),
+[`EXIT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#exit-statement-node).
 
 ![stmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/stmt-label.png)
 
@@ -1074,6 +1115,16 @@ statementNode :=
 
 Nine statement nodes represent control statements:
 
+[`PCALL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#procedure-call-node),
+[`RETURN`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#return-statement-node),
+[`IF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#if-statement-node),
+[`SWITCH`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#case-statement-node),
+[`LOOP`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#loop-statement-node),
+[`WHILE`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#while-statement-node),
+[`REPEAT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#repeat-statement-node),
+[`FORTO`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#for-statement-node),
+[`EXIT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#exit-statement-node).
+
 ![ctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ctrlstmt-label.png)
 
 ```
@@ -1083,6 +1134,12 @@ controlStmt :=
 ```
 
 Five statement nodes represent loop control statements:
+
+[`LOOP`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#loop-statement-node),
+[`WHILE`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#while-statement-node),
+[`REPEAT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#repeat-statement-node),
+[`FORTO`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#for-statement-node),
+[`EXIT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#exit-statement-node).
 
 ![loopctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopctrlstmt-label.png)
 
@@ -1483,9 +1540,31 @@ pointer :=
 
 There are 25 nodes that may represent expressions or sub-expressions:
 
-`NOT`, `AND `, `OR`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`,
-`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`,
-`DESIG `, `FCALL `, `SETVAL `, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+[`NOT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-negation-expression-node),
+[`AND`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-conjunction-expression-node),
+[`OR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-disjunction-expression-node),
+[`EQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#equality-expression-node),
+[`NEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#inequality-expression-node),
+[`LT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#less-than-expression-node),
+[`LTEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#less-than-or-equal-expression-node),
+[`GT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#greater-than-expression-node),
+[`GTEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#greater-than-or-equal-expression-node),
+[`IN`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-membership-expression-node),
+[`NEG`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#arithmetic-negation-expression-node),
+[`PLUS`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#plus-expression-node),
+[`MINUS`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#minus-expression-node),
+[`STAR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#star-expression-node),
+[`SLASH`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#slash-expression-node),
+[`DIV`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#euclidean-division-expression-node),
+[`MOD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#remainder-of-euclidean-division-expression-node),
+[`SETDIFF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-difference-expression-node),
+[`DESIG`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#designator-node),
+[`FCALL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#function-call-expression-node),
+[`SETVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-value-expression-node).
+[`INTVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#whole-number-value-node),
+[`REALVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#real-number-value-node),
+[`CHRVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#character-code-value-node),
+[`QUOTEDVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#quoted-character-or-string-value-node).
 
 ![expr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/expr-label.png)
 
@@ -1499,7 +1578,9 @@ expr :=
 
 There are three boolean expression nodes:
 
-`NOT`, `AND`, `OR`.
+[`NOT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-negation-expression-node),
+[`AND`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-conjunction-expression-node),
+[`OR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#logical-disjunction-expression-node).
 
 ![boolexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/boolexpr-label.png)
 
@@ -1511,7 +1592,13 @@ boolExpr :=
 
 There are seven relational expression nodes:
 
-`EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`.
+[`EQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#equality-expression-node),
+[`NEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#inequality-expression-node),
+[`LT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#less-than-expression-node),
+[`LTEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#less-than-or-equal-expression-node),
+[`GT`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#greater-than-expression-node),
+[`GTEQ`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#greater-than-or-equal-expression-node),
+[`IN`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-membership-expression-node).
 
 ![relexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/relexpr-label.png)
 
@@ -1523,7 +1610,14 @@ relationalExpr :=
 
 There are eight arithmetic expression nodes:
 
-`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`.
+[`NEG`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#arithmetic-negation-expression-node),
+[`PLUS`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#plus-expression-node),
+[`MINUS`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#minus-expression-node),
+[`STAR`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#star-expression-node),
+[`SLASH`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#slash-expression-node),
+[`DIV`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#euclidean-division-expression-node),
+[`MOD`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#remainder-of-euclidean-division-expression-node),
+[`SETDIFF`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#set-difference-expression-node).
 
 ![arithmexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/arithmexpr-label.png)
 
@@ -1536,7 +1630,10 @@ arithmeticExpr :=
 
 There are four literal value expression nodes:
 
-`INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+[`INTVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#whole-number-value-node),
+[`REALVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#real-number-value-node),
+[`CHRVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#character-code-value-node),
+[`QUOTEDVAL`](https://github.com/m2sf/m2sharp/wiki/AST-Specification#quoted-character-or-string-value-node).
 
 ![litval-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/litval-label.png)
 
